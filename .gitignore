@@ -8,8 +8,8 @@ coverage/
 *.log
 
 # Private candidate data must never be committed
-data/
-applications/
-cover_letters/
+/data/
+/applications/
+/cover_letters/
 *.pdf
 !examples/**/*.pdf

@@ -1,0 +1,20 @@
+{
+  "id": "main",
+  "language": "en",
+  "title": "Software Engineer",
+  "summary": "default",
+  "sections": ["profile", "experience", "skills", "projects", "education", "certifications", "languages"],
+  "experience": [
+    { "id": "nordic-pay", "bullets": ["np-checkout", "np-testing"] },
+    { "id": "harbor-labs", "bullets": ["hl-api", "hl-team"] }
+  ],
+  "skills": [
+    { "category": "languages", "items": "all" },
+    { "category": "frameworks", "items": "all" },
+    { "category": "testing", "items": "all" }
+  ],
+  "projects": [{ "id": "trace-cli" }],
+  "education": "all",
+  "certifications": "all",
+  "languages": "all"
+}

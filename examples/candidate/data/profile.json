@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "last_reviewed": "2026-12-29",
+  "basics": {
+    "name": "Alex Rivera",
+    "default_title": "Software Engineer",
+    "phone": "+49 30 5550199",
+    "email": "alex.rivera@example.com",
+    "location": "Berlin, Germany",
+    "links": [
+      { "id": "linkedin", "label": "linkedin.com/in/alex-rivera-example", "url": "https://www.linkedin.com/in/alex-rivera-example/" },
+      { "id": "github", "label": "github.com/alexrivera-example", "url": "https://github.com/alexrivera-example" },
+      { "id": "website", "label": "alexrivera.example.dev", "url": "https://alexrivera.example.dev" }
+    ]
+  },
+  "summaries": {
+    "default": "Software Engineer with 4 years of experience building web applications in TypeScript, React, and Vue. Focused on testing, performance, and reliable delivery."
+  },
+  "experience": [
+    {
+      "id": "nordic-pay",
+      "title": "Software Engineer (Front-End)",
+      "company": "NordicPay GmbH",
+      "location": "Berlin, Germany",
+      "start": "03/2023",
+      "end": "present",
+      "stack": "TypeScript / React / Vue 3",
+      "meta": ["Hybrid"],
+      "bullets": [
+        { "id": "np-checkout", "tags": ["react", "typescript", "payments"], "text": "Built a modular checkout flow in React and TypeScript serving 120,000 monthly transactions." },
+        { "id": "np-testing", "tags": ["testing", "vitest", "playwright"], "text": "Added Vitest unit tests and Playwright end-to-end suites, raising coverage to 92%." },
+        { "id": "np-a11y", "tags": ["accessibility", "aria", "wcag"], "note": "Pool only: use when a role asks for accessibility.", "text": "Audited payment forms for WCAG AA compliance and keyboard navigation." }
+      ]
+    },
+    {
+      "id": "harbor-labs",
+      "title": "Junior Software Engineer",
+      "company": "Harbor Labs",
+      "location": "Hamburg, Germany",
+      "start": "01/2021",
+      "end": "02/2023",
+      "stack": "TypeScript / Node.js / Python",
+      "meta": ["Remote"],
+      "bullets": [
+        { "id": "hl-api", "tags": ["nodejs", "api", "typescript"], "text": "Developed REST endpoints in Node.js and TypeScript for customer onboarding." },
+        { "id": "hl-team", "tags": ["leadership", "code-review"], "text": "Coordinated sprint demos and code reviews across a team of 4 engineers." }
+      ]
+    }
+  ],
+  "skills": {
+    "categories": [
+      {
+        "id": "languages",
+        "label": "Programming Languages",
+        "items": ["TypeScript", "JavaScript", "Python", "HTML/CSS"],
+        "extra": [{ "name": "C++", "evidence": "University coursework" }]
+      },
+      {
+        "id": "frameworks",
+        "label": "Frameworks",
+        "items": ["React", "Vue 3", "Node.js"],
+        "extra": [{ "name": "Nuxt", "evidence": "Personal project" }]
+      },
+      {
+        "id": "testing",
+        "label": "Testing",
+        "items": ["Vitest", "Playwright"],
+        "extra": []
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "trace-cli",
+      "name": "Trace CLI",
+      "description": "Command-line tool in TypeScript that inspects HTTP latency across microservices.",
+      "stack": ["TypeScript", "Node.js"],
+      "url": "https://github.com/alexrivera-example/trace-cli",
+      "tags": ["typescript", "cli", "nodejs"],
+      "confidence": "reviewed",
+      "verified": "2026-12-29"
+    }
+  ],
+  "projects_not_cataloged": [],
+  "education": [
+    {
+      "id": "bsc",
+      "degree": "B.Sc. Computer Science",
+      "institution": "TU Berlin",
+      "location": "Berlin, Germany",
+      "start": "10/2017",
+      "end": "09/2020",
+      "coursework": ["Algorithms", "Distributed Systems", "Software Engineering"]
+    }
+  ],
+  "certifications": ["AWS Certified Cloud Practitioner"],
+  "spoken_languages": [
+    { "language": "English", "level": "Fluent" },
+    { "language": "German", "level": "B2" }
+  ]
+}
