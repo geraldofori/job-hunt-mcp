@@ -36,10 +36,6 @@ npx tsx src/cli.ts install --client opencode --dry-run
 
 Set `JOB_HUNT_HOME` to your private data folder (defaults to `~/Documents/CVs`). Personal data is never stored in this repository.
 
-## Credits
-
-Inspired by [sindhujaIBM/career-mcp](https://github.com/sindhujaibm/career-mcp), `zovo-one/mcp-resume`, [Conorcparis/job-hunter-lite](https://github.com/Conorcparis/job-hunter-lite), and [RohiRIK/jobsearch-plugin](https://github.com/RohiRIK/jobsearch-plugin).
-
 ## License
 
 [MIT](LICENSE)
